@@ -12,7 +12,7 @@ _Example_
              ... 
              ..  
    
-The property name describe the variable used to identify the component, the visualpanel name property describe the namespace which we can identify the component in our code using : `Activity.activityName` 
+The property name describe the variable used to identify the component, the visualpanel name property describe the namespace which we can than identify the component in our code using : `Activity.activityName` 
 
 We can use the title tag for any tag-component in plain text or any translation property variable in **./EBINeutrinoROOT/resources/language** folder.  
 
