@@ -1,4 +1,4 @@
-The EBI Neutrino GUI is defined using xml, this XML Files can be found in the Resource Folder.  **./EBINeutrinoROOT/resources/views** there are files like this:
+The EBI Neutrino GUI are defined using xml, this XML Files can be found in the Resource Folder.  **./EBINeutrinoROOT/resources/views** there are files like this:
 
 _Example_
 
