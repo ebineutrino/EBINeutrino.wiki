@@ -23,4 +23,4 @@ The codecontrol xml tag specify the script file to be bind within this GUI View.
  
  `<codecontrol name="groovy" path="csvExport/activityCSV.groovy"/>`
 
-The name describe the engine to be used to parse the script, the location where the codecontrol will search for script is specified with the path property. 
+The name describe the engine to be used to parse the script, the location where the codecontrol will search for script, is specified with the path property. 
